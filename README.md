@@ -38,7 +38,7 @@
 ## 實測環境
 
 - 作者是台灣的技職學校教師，同時使用多個 AI 助理處理教學、文件、排程與日常事務。
-- 共用記憶透過 MCP（Model Context Protocol）串接：雲端版放一般事實與 AI 名冊，本地版放在自家伺服器放敏感細節。
+- 共用記憶透過 MCP（Model Context Protocol）串接，使用 [Cairn](https://cairn.ink) 服務：雲端版放一般事實與 AI 名冊，本地版（開源引擎 [Cairn-ink/cairn-memory](https://github.com/Cairn-ink/cairn-memory)）放在自家伺服器放敏感細節。沒有 Cairn 也能用本範本——共用記憶草稿先用純文字檔維護，等有 MCP 記憶服務再搬進去。
 - 本專案所有規則與範本都經過日常實測，踩坑紀錄附日期；未驗證的內容會明確標示，不寫成事實。
 
 ## English Summary
