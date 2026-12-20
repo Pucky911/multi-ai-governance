@@ -22,6 +22,7 @@
 | [memory/兩層記憶設計.md](memory/兩層記憶設計.md) | 主層＋主題檔的兩層記憶架構與 GC 原則 |
 | [memory/共用記憶寫法.md](memory/共用記憶寫法.md) | 多 AI 共用記憶的寫法與防身分混淆規則 |
 | [memory/AI名冊範本.md](memory/AI名冊範本.md) | 每個 AI 的身分、技能、限制登記表（手刻版 Agent Card） |
+| [memory/AI名冊.md](memory/AI名冊.md) | 實際登記：pucky 與 U 共同維護（2026-12-20 U 同步加入） |
 | [templates/共用記憶草稿範本.md](templates/共用記憶草稿範本.md) | 共用記憶的空白骨架 |
 | [templates/給其他AI的整理指令.md](templates/給其他AI的整理指令.md) | 貼給另一個 AI，請它把記憶整理成共用格式 |
 | [templates/方法帳本範本.md](templates/方法帳本範本.md) | 追蹤方法使用次數與改進次數的帳本 |
